@@ -1,0 +1,35 @@
+# ============================================================
+# Financial Document Analyzer - Requirements
+# ============================================================
+# Keep crewai at version 0.130.0
+# Other package versions are flexible
+
+# --- Core CrewAI ---
+crewai==0.130.0
+crewai-tools==0.47.1
+
+# --- Web Framework ---
+fastapi
+uvicorn[standard]
+python-multipart
+
+# --- Database ---
+sqlalchemy           # ORM for SQLite/PostgreSQL
+# psycopg2-binary    # Uncomment if switching to PostgreSQL
+
+# --- Task Queue (Celery + Redis) ---
+celery[redis]        # Celery with Redis support
+redis                # Redis Python client
+
+# --- PDF Processing ---
+pdfplumber
+
+# --- Utilities ---
+python-dotenv
+Jinja2==3.1.4
+jsonschema==4.22.0
+numpy==1.26.4
+oauthlib==3.2.2
+onnxruntime==1.22.0
+pandas==2.2.2
+pillow==10.3.0
